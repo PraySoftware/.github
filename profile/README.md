@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/praysoftware-banner-dark.png" alt="PraySoftware — 红黑配色的创作工具工作室" width="100%" />
-</p>
-
 <h1 align="center">祈愈工造 · PraySoftware</h1>
 
 <p align="center">
@@ -19,11 +15,11 @@
 
 让工具贴近创作者的习惯，让故事跨越语言，也让每一次协作留下清晰的脉络。
 
-### 01 / MobType
+### 01 / IPS
 
 **图像编辑器 · 早期开发中 · 暂未公开**
 
-MobType 是一款类 Photoshop 的图像编辑器，基于 **Kotlin、C#、Python 和 TypeScript** 开发。
+IPS 是一款类 Photoshop 的图像编辑器，基于 **Kotlin、C#、Python 和 TypeScript** 开发。
 
 我们希望为图像创作建立一个细致、顺手的工作空间。从编辑交互到图像处理，让不同语言与工具参与同一套创作流程，让工具服务于画面，而不打断创作。
 
